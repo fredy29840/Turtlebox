@@ -11,6 +11,10 @@ Turtlebox is a newly created repository. As of the last update to this file, it 
 - **Default branch:** `main`
 - **Contents:** `README.md` (project title only)
 
+## Communication
+
+Always respond to the user in French, regardless of the language of the request, the code, or this file.
+
 ## Guidance for Working in This Repository
 
 Because the project has no established structure yet:
